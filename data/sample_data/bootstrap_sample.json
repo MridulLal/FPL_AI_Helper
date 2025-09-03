@@ -1,0 +1,12 @@
+{
+  "time": 1690000000,
+  "elements": [
+    {"id": 1, "first_name": "Sample", "second_name": "Player", "team": 1, "position": "MID", "now_cost": 95, "total_points": 45}
+  ],
+  "teams": [
+    {"id": 1, "name": "Sample FC", "short_name": "SFC"}
+  ],
+  "element_types": [
+    {"id": 1, "singular_name": "Goalkeeper"}
+  ]
+}
